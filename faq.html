@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAQ : CV, entretien, mobilité, entreprises | Axe RH Strategy</title>
+<meta name="description" content="Vos questions sur l'accompagnement, le CV, l'entretien, Campus France, la mobilité France-Tunisie et les missions RH en entreprise.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--or:#C9A84C;--or-light:#F5EDD6;--or-mid:#8A6420;--creme:#FAF8F3;--creme-dark:#F2EDE3;--dark:#181714;--mid:#5A5550;--border:#E4DDD0;--white:#FFF}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--creme);color:var(--dark);font-size:16px;line-height:1.7;overflow-x:hidden}
+h1,h2,h3,.big{font-family:'Cormorant Garamond',serif;font-weight:400;line-height:1.2;text-wrap:balance}
+a{color:var(--or-mid)}
+a:focus-visible,button:focus-visible,input:focus-visible+span{outline:2px solid var(--or);outline-offset:3px}
+.container{max-width:1100px;margin:0 auto;padding:0 4rem}
+.top{background:var(--dark);color:#fff;padding:5rem 0}
+.home{display:inline-block;color:var(--or);text-decoration:none;font-size:15px;margin-bottom:1.25rem}.home:hover{text-decoration:underline}
+.top h1{font-size:clamp(36px,5.5vw,60px);font-weight:300;max-width:17em}
+.top h1 strong{color:var(--or);font-weight:600}
+.top p{max-width:40em;color:rgba(255,255,255,.78);margin:1.5rem 0 2.25rem;font-size:17px}
+.btn{display:inline-block;background:var(--or);color:var(--dark);text-decoration:none;padding:14px 28px;font:500 15px 'DM Sans',sans-serif;border:0;border-radius:3px;cursor:pointer;transition:background .2s}
+.btn:hover{background:#E0BC6A}
+.btn.dark{background:var(--dark);color:#fff}.btn.dark:hover{background:#2A2724}
+section{padding:5rem 0}
+section.w{background:var(--white)}section.c{background:var(--creme-dark)}
+section h2{font-size:clamp(28px,3.5vw,42px);margin-bottom:1.25rem}
+section h2+p{max-width:42em;color:var(--mid);margin-bottom:2.5rem}
+h3{font-size:24px;font-weight:600;margin-bottom:.6rem}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--border);border-radius:8px;overflow:hidden;background:var(--white)}
+.g3>div{padding:2rem 1.75rem;border-right:1px solid var(--border)}.g3>div:last-child{border-right:0}
+.g3 p,.row p,.row li,.two p{color:var(--mid);font-size:15px}
+.g3 ul,.row ul{padding-left:1.1rem;margin-top:.75rem}.g3 li{color:var(--mid);font-size:15px;margin-bottom:.35rem}
+.big{font-size:54px;color:var(--or-mid);line-height:1;margin-bottom:.75rem}
+.row{display:grid;grid-template-columns:16rem 1fr;gap:2.5rem;padding:2rem 0;border-top:1px solid var(--border)}
+.row:last-child{border-bottom:1px solid var(--border)}
+.row p+p{margin-top:.75rem}
+.row b{color:var(--dark);font-weight:500}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+.two p+p{margin-top:1rem}
+.scroll{overflow-x:auto;background:var(--white);border:1px solid var(--border);border-radius:8px}
+table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}
+th,td{text-align:left;padding:1rem 1.25rem;border-bottom:1px solid var(--border);vertical-align:top}
+th{font-weight:500;background:var(--or-light)}tr:last-child td{border-bottom:0}
+details{border-top:1px solid var(--border);padding:1.1rem 0}details:last-child{border-bottom:1px solid var(--border)}
+summary{cursor:pointer;font-weight:500}details p{color:var(--mid);margin-top:.6rem;max-width:44em}
+.end{background:var(--dark);color:#fff;text-align:center}
+.end p{color:rgba(255,255,255,.75);margin:0 auto 2rem!important}
+.src{font-size:14px;color:var(--mid);margin-top:2rem}
+fieldset{border:0;border-top:1px solid var(--border);padding:1.4rem 0;display:grid;grid-template-columns:1fr auto;gap:1rem 2rem;align-items:center}
+legend{float:left;font-weight:500;width:100%}
+.opts{display:flex;flex-wrap:wrap;gap:.5rem}.opts label{position:relative}
+.opts label{cursor:pointer}.opts input{position:absolute;opacity:0}
+.opts span{display:block;padding:.5rem 1rem;border:1px solid var(--border);border-radius:3px;background:var(--creme);font-size:15px;white-space:nowrap}
+.opts input:checked+span{background:var(--dark);color:#fff;border-color:var(--dark)}
+#res{margin-top:2.5rem;padding:2rem;background:var(--or-light);border-radius:8px}#res ul{padding-left:1.1rem;margin:.75rem 0 1.5rem}#res li{margin-bottom:.5rem}
+@media(max-width:900px){.container{padding:0 1.5rem}.g3,.two,.row{grid-template-columns:1fr}.g3>div{border-right:0;border-bottom:1px solid var(--border)}.g3>div:last-child{border-bottom:0}.two{gap:2rem}.row{gap:.75rem}section,.top{padding:3.5rem 0}fieldset{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="top"><div class="container"><a class="home" target="_blank" rel="noopener" href="https://www.axe-rh-strategy.com">Axe RH Strategy</a><h1>Questions <strong>fréquentes.</strong></h1><p>Tout ce que vous devez savoir avant de me contacter.</p><a class="btn " target="_blank" rel="noopener" href="https://calendly.com/axerhstrategy/30min">Prendre rendez-vous</a></div></header>
+<main>
+<section class=w><div class="container"><h2>L'accompagnement</h2><details><summary>Comment se déroule un accompagnement avec vous ?</summary><p>Tout commence par un premier échange pour comprendre votre situation, vos objectifs et vos blocages. Sur cette base, je définis avec vous la formule la plus adaptée. Chaque accompagnement est construit sur mesure, sans programme standard appliqué à tout le monde.</p></details><details><summary>Comment se passe le premier échange ?</summary><p>Prenez rendez-vous directement via <a target="_blank" rel="noopener" href="https://calendly.com/axerhstrategy/30min">Calendly</a>. Lors de cet échange, je vous dirai clairement si et comment je peux vous aider. La suite se décide ensemble.</p></details><details><summary>Est-ce que vous travaillez à distance ?</summary><p>Oui, l'intégralité des accompagnements se fait à distance, par visio, e-mail et échanges écrits. Cela me permet de travailler aussi bien avec des personnes basées en Tunisie qu'en France ou ailleurs.</p></details><details><summary>En combien de temps voit-on des résultats ?</summary><p>Cela dépend de votre situation et de l'accompagnement choisi. Pour une refonte de CV et de profil LinkedIn, les premiers retours recruteurs arrivent généralement sous 2 à 4 semaines. Pour un coaching entretien, vous abordez votre prochain entretien différemment dès la première session.</p></details><details><summary>Proposez-vous des accompagnements en groupe ?</summary><p>Pas pour le moment. Je travaille uniquement en suivi individuel, ce qui garantit un accompagnement réellement adapté à votre parcours et à vos objectifs.</p></details><details><summary>Vous accompagnez aussi les entreprises ?</summary><p>Oui. J'interviens en mode conseil RH senior : structuration RH, recrutement, dialogue social, conformité. Ces missions démarrent après un premier échange pour cadrer le besoin. <a target="_blank" rel="noopener" href="https://www.axe-rh-strategy.com/entreprises">Voir la page Entreprises</a></p></details></div></section><section><div class="container"><h2>CV et candidature</h2><details><summary>Mon CV est déjà bien fait, est-ce que ça vaut quand même le coup ?</summary><p>La plupart des personnes qui me disent ça ont un CV qui leur semble bien, mais qui ne passe pas les filtres ATS ou ne retient pas l'attention d'un recruteur en 6 secondes. Ce n'est pas une question d'esthétique, c'est une question de stratégie de positionnement. Envoyez-moi votre CV, je vous dis honnêtement ce que j'en pense.</p></details><details><summary>Vous travaillez aussi sur les profils LinkedIn ?</summary><p>Oui, LinkedIn fait partie intégrante du Pack « Candidature Choc ». Un CV sans LinkedIn optimisé, c'est une candidature incomplète : beaucoup de recruteurs regardent votre profil avant de vous appeler.</p></details><details><summary>Je suis en reconversion, est-ce que vous pouvez m'aider ?</summary><p>Cela dépend de votre situation. Mon expertise porte sur le repositionnement de profils RH et les transitions dans les métiers du conseil et des services. Si votre reconversion s'inscrit dans ce périmètre, je peux vous aider à identifier vos compétences transférables et à construire un positionnement clair. Pour les secteurs très éloignés, je vous orienterai honnêtement vers les ressources les plus adaptées.</p></details><details><summary>Où trouver des modèles de CV et de lettres ?</summary><p>Sur ce site : <a target="_blank" rel="noopener" href="https://axe-rh.github.io/axe-rh-coach/modeles-cv.html">modèles de CV</a>, <a target="_blank" rel="noopener" href="https://axe-rh.github.io/axe-rh-coach/modeles-lettres.html">lettres de motivation</a>, <a target="_blank" rel="noopener" href="https://axe-rh.github.io/axe-rh-coach/modeles-emails.html">e-mails de candidature</a>. Vous pouvez aussi vous entraîner avec le <a target="_blank" rel="noopener" href="https://www.axe-rh-strategy.com/coach-entretien">coach entretien</a>.</p></details></div></section><section class=w><div class="container"><h2>Mobilité France-Tunisie</h2><details><summary>Est-ce que vous faites les visas ?</summary><p>Non. Je n'établis pas de visas et ne me substitue pas aux autorités consulaires. Mon rôle est de vous préparer et de vous orienter : comprendre la procédure, constituer un dossier solide, éviter les erreurs courantes qui entraînent des refus. La décision d'octroi de visa appartient exclusivement au Consulat général de France à Tunis.</p></details><details><summary>Pouvez-vous m'aider pour la procédure Campus France ?</summary><p>Oui. Je vous accompagne dans la compréhension de la procédure, la constitution de votre dossier électronique sur la plateforme Études en France et la préparation à l'entretien Campus France.</p></details><details><summary>Vous accompagnez aussi les mineurs ?</summary><p>Oui, j'accompagne les familles dont l'enfant mineur prépare ses études en France, notamment les bacheliers du réseau AEFE. L'accompagnement s'adresse aux parents, pour les aider à constituer un dossier complet et à éviter les blocages administratifs.</p></details><details><summary>Quelle est la différence entre un visa VLS-TS et un visa mineur scolarisé ?</summary><p>Le VLS-TS (visa long séjour valant titre de séjour) est délivré aux étudiants majeurs. Il doit être validé en ligne dans les 3 mois suivant l'arrivée en France.</p><p>Le visa mineur scolarisé est destiné aux moins de 18 ans dont les parents ne résident pas en France. Il ne nécessite pas de validation en ligne, mais exige une autorisation parentale légalisée et les coordonnées d'un répondant en France.</p><p><a target="_blank" rel="noopener" href="https://www.axe-rh-strategy.com/mobilit%C3%A9">Consulter les guides mobilité</a></p></details></div></section><section class="end"><div class="container"><h2>Votre question n'est pas ici ?</h2><p>Prenez rendez-vous pour un premier échange. Je vous dirai clairement si et comment je peux vous aider.</p><a class="btn " target="_blank" rel="noopener" href="https://calendly.com/axerhstrategy/30min">Me contacter</a></div></section>
+</main>
+</body>
+</html>
