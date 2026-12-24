@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diagnostic RH gratuit pour PME | Axe RH Strategy</title>
+<meta name="description" content="Diagnostic RH gratuit en 10 questions : conformité, CSE, entretiens, salaires, recrutement. Score immédiat et liste d'actions, sans inscription.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--or:#C9A84C;--or-light:#F5EDD6;--or-mid:#8A6420;--creme:#FAF8F3;--creme-dark:#F2EDE3;--dark:#181714;--mid:#5A5550;--border:#E4DDD0;--white:#FFF}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--creme);color:var(--dark);font-size:16px;line-height:1.7;overflow-x:hidden}
+h1,h2,h3,.big{font-family:'Cormorant Garamond',serif;font-weight:400;line-height:1.2;text-wrap:balance}
+a{color:var(--or-mid)}
+a:focus-visible,button:focus-visible,input:focus-visible+span{outline:2px solid var(--or);outline-offset:3px}
+.container{max-width:1100px;margin:0 auto;padding:0 4rem}
+.top{background:var(--dark);color:#fff;padding:5rem 0}
+.top h1{font-size:clamp(36px,5.5vw,60px);font-weight:300;max-width:17em}
+.top h1 strong{color:var(--or);font-weight:600}
+.top p{max-width:40em;color:rgba(255,255,255,.78);margin:1.5rem 0 2.25rem;font-size:17px}
+.btn{display:inline-block;background:var(--or);color:var(--dark);text-decoration:none;padding:14px 28px;font:500 15px 'DM Sans',sans-serif;border:0;border-radius:3px;cursor:pointer;transition:background .2s}
+.btn:hover{background:#E0BC6A}
+.btn.dark{background:var(--dark);color:#fff}.btn.dark:hover{background:#2A2724}
+section{padding:5rem 0}
+section.w{background:var(--white)}section.c{background:var(--creme-dark)}
+section h2{font-size:clamp(28px,3.5vw,42px);margin-bottom:1.25rem}
+section h2+p{max-width:42em;color:var(--mid);margin-bottom:2.5rem}
+h3{font-size:24px;font-weight:600;margin-bottom:.6rem}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--border);border-radius:8px;overflow:hidden;background:var(--white)}
+.g3>div{padding:2rem 1.75rem;border-right:1px solid var(--border)}.g3>div:last-child{border-right:0}
+.g3 p,.row p,.row li,.two p{color:var(--mid);font-size:15px}
+.g3 ul,.row ul{padding-left:1.1rem;margin-top:.75rem}.g3 li{color:var(--mid);font-size:15px;margin-bottom:.35rem}
+.big{font-size:54px;color:var(--or-mid);line-height:1;margin-bottom:.75rem}
+.row{display:grid;grid-template-columns:16rem 1fr;gap:2.5rem;padding:2rem 0;border-top:1px solid var(--border)}
+.row:last-child{border-bottom:1px solid var(--border)}
+.row p+p{margin-top:.75rem}
+.row b{color:var(--dark);font-weight:500}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+.two p+p{margin-top:1rem}
+.scroll{overflow-x:auto;background:var(--white);border:1px solid var(--border);border-radius:8px}
+table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}
+th,td{text-align:left;padding:1rem 1.25rem;border-bottom:1px solid var(--border);vertical-align:top}
+th{font-weight:500;background:var(--or-light)}tr:last-child td{border-bottom:0}
+details{border-top:1px solid var(--border);padding:1.1rem 0}details:last-child{border-bottom:1px solid var(--border)}
+summary{cursor:pointer;font-weight:500}details p{color:var(--mid);margin-top:.6rem;max-width:44em}
+.end{background:var(--dark);color:#fff;text-align:center}
+.end p{color:rgba(255,255,255,.75);margin:0 auto 2rem!important}
+.src{font-size:14px;color:var(--mid);margin-top:2rem}
+fieldset{border:0;border-top:1px solid var(--border);padding:1.4rem 0;display:grid;grid-template-columns:1fr auto;gap:1rem 2rem;align-items:center}
+legend{float:left;font-weight:500;width:100%}
+.opts{display:flex;flex-wrap:wrap;gap:.5rem}.opts label{position:relative}
+.opts label{cursor:pointer}.opts input{position:absolute;opacity:0}
+.opts span{display:block;padding:.5rem 1rem;border:1px solid var(--border);border-radius:3px;background:var(--creme);font-size:15px;white-space:nowrap}
+.opts input:checked+span{background:var(--dark);color:#fff;border-color:var(--dark)}
+#res{margin-top:2.5rem;padding:2rem;background:var(--or-light);border-radius:8px}#res ul{padding-left:1.1rem;margin:.75rem 0 1.5rem}#res li{margin-bottom:.5rem}
+@media(max-width:900px){.container{padding:0 1.5rem}.g3,.two,.row{grid-template-columns:1fr}.g3>div{border-right:0;border-bottom:1px solid var(--border)}.g3>div:last-child{border-bottom:0}.two{gap:2rem}.row{gap:.75rem}section,.top{padding:3.5rem 0}fieldset{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="top"><div class="container"><h1>Votre diagnostic RH <strong>en 10 questions.</strong></h1><p>Répondez pour votre entreprise, obtenez un score et la liste des actions à mener. Sans inscription : vos réponses restent dans votre navigateur.</p><a class="btn" href="#f">Commencer</a></div></header>
+<main>
+<section class="w"><div class="container"><form id="f"><fieldset><legend>1. Votre document unique d'évaluation des risques (DUERP) est-il à jour ?</legend><div class="opts"><label><input type="radio" name="q0" value="2"><span>Oui</span></label><label><input type="radio" name="q0" value="1"><span>En partie</span></label><label><input type="radio" name="q0" value="0"><span>Non</span></label><label><input type="radio" name="q0" value="x"><span>Non concerné</span></label></div></fieldset><fieldset><legend>2. Chaque salarié a-t-il un contrat ou un avenant à jour, avec la bonne classification ?</legend><div class="opts"><label><input type="radio" name="q1" value="2"><span>Oui</span></label><label><input type="radio" name="q1" value="1"><span>En partie</span></label><label><input type="radio" name="q1" value="0"><span>Non</span></label><label><input type="radio" name="q1" value="x"><span>Non concerné</span></label></div></fieldset><fieldset><legend>3. Savez-vous quand a lieu le prochain entretien de parcours professionnel de chacun ?</legend><div class="opts"><label><input type="radio" name="q2" value="2"><span>Oui</span></label><label><input type="radio" name="q2" value="1"><span>En partie</span></label><label><input type="radio" name="q2" value="0"><span>Non</span></label><label><input type="radio" name="q2" value="x"><span>Non concerné</span></label></div></fieldset><fieldset><legend>4. Si vous avez 11 salariés ou plus, votre CSE est-il en place ?</legend><div class="opts"><label><input type="radio" name="q3" value="2"><span>Oui</span></label><label><input type="radio" name="q3" value="1"><span>En partie</span></label><label><input type="radio" name="q3" value="0"><span>Non</span></label><label><input type="radio" name="q3" value="x"><span>Non concerné</span></label></div></fieldset><fieldset><legend>5. Avez-vous une grille de salaires que vous sauriez expliquer à un salarié ?</legend><div class="opts"><label><input type="radio" name="q4" value="2"><span>Oui</span></label><label><input type="radio" name="q4" value="1"><span>En partie</span></label><label><input type="radio" name="q4" value="0"><span>Non</span></label><label><input type="radio" name="q4" value="x"><span>Non concerné</span></label></div></fieldset><fieldset><legend>6. Vos managers sont-ils formés à recruter sans discriminer ?</legend><div class="opts"><label><input type="radio" name="q5" value="2"><span>Oui</span></label><label><input type="radio" name="q5" value="1"><span>En partie</span></label><label><input type="radio" name="q5" value="0"><span>Non</span></label><label><input type="radio" name="q5" value="x"><span>Non concerné</span></label></div></fieldset><fieldset><legend>7. Chaque nouvel arrivant suit-il un parcours d'intégration écrit ?</legend><div class="opts"><label><input type="radio" name="q6" value="2"><span>Oui</span></label><label><input type="radio" name="q6" value="1"><span>En partie</span></label><label><input type="radio" name="q6" value="0"><span>Non</span></label><label><input type="radio" name="q6" value="x"><span>Non concerné</span></label></div></fieldset><fieldset><legend>8. Connaissez-vous votre taux de départ et ses causes ?</legend><div class="opts"><label><input type="radio" name="q7" value="2"><span>Oui</span></label><label><input type="radio" name="q7" value="1"><span>En partie</span></label><label><input type="radio" name="q7" value="0"><span>Non</span></label><label><input type="radio" name="q7" value="x"><span>Non concerné</span></label></div></fieldset><fieldset><legend>9. Avez-vous repéré les postes qui seront difficiles à remplacer d'ici 3 ans ?</legend><div class="opts"><label><input type="radio" name="q8" value="2"><span>Oui</span></label><label><input type="radio" name="q8" value="1"><span>En partie</span></label><label><input type="radio" name="q8" value="0"><span>Non</span></label><label><input type="radio" name="q8" value="x"><span>Non concerné</span></label></div></fieldset><fieldset><legend>10. Quelqu'un est-il clairement chargé des RH dans l'entreprise ?</legend><div class="opts"><label><input type="radio" name="q9" value="2"><span>Oui</span></label><label><input type="radio" name="q9" value="1"><span>En partie</span></label><label><input type="radio" name="q9" value="0"><span>Non</span></label><label><input type="radio" name="q9" value="x"><span>Non concerné</span></label></div></fieldset><button class="btn dark" type="submit">Voir mon résultat</button></form><div id="res" tabindex="-1" aria-live="polite" hidden></div><p class="src">Ce test donne un premier repérage. Il ne remplace pas un audit de conformité.</p></div></section><script>
+const A=["Mettre à jour le DUERP : il est obligatoire dès le premier salarié.", "Vérifier contrats et classifications au regard de votre convention collective.", "Dresser l'échéancier des entretiens de parcours professionnel : première année, puis tous les 4 ans au plus.", "Organiser les élections du CSE, ou établir le procès-verbal de carence.", "Construire une grille de salaires fondée sur des critères objectifs, avant la transparence salariale.", "Former les managers au recrutement et fournir une trame d'entretien commune.", "Formaliser l'intégration : premier jour, premier mois, fin de période d'essai.", "Suivre les départs et mener un entretien de sortie systématique.", "Identifier les postes clés et préparer la transmission des compétences.", "Désigner un responsable RH, en interne ou à temps partagé."];
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();
+  const r=A.map((_,i)=>{const c=document.querySelector('input[name=q'+i+']:checked');return c?c.value:null;});
+  const box=document.getElementById('res');box.hidden=false;
+  const miss=r.map((v,i)=>v===null?i+1:0).filter(Boolean);
+  if(miss.length){box.innerHTML='<h3>Il manque des réponses</h3><p>Questions '+miss.join(', ')+'.</p>';box.focus();return;}
+  const n=r.filter(v=>v!=='x').map(Number);
+  if(!n.length){box.innerHTML='<h3>Aucun point évalué</h3><p>Toutes les questions sont marquées « Non concerné ».</p>';box.focus();return;}
+  const s=Math.round(n.reduce((a,b)=>a+b,0)/(2*n.length)*100);
+  const t=s>=80?'Des bases solides':s>=50?'Des points à consolider':'Des urgences à traiter';
+  const l=[0,1].flatMap(k=>A.filter((_,i)=>r[i]===String(k)));
+  box.innerHTML='<div class="big">'+s+' / 100</div><h3>'+t+'</h3>'+(l.length?'<p>À traiter, en commençant par les réponses « Non » :</p><ul>'+l.map(x=>'<li>'+x+'</li>').join('')+'</ul>':'<p>Aucune action prioritaire ne ressort de vos réponses.</p>')+'<a class="btn dark" target="_blank" rel="noopener" href="https://calendly.com/axerhstrategy/30min">En parler avec Eya TRABELSI</a>';
+  box.focus();
+});
+</script>
+</main>
+</body>
+</html>
