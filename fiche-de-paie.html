@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comprendre une fiche de paie, ligne par ligne | Axe RH</title>
+<meta name="description" content="Comprendre une fiche de paie : brut, cotisations, net social, net imposable, impôt et net versé. Exemple interactif et points à vérifier.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--or:#C9A84C;--or-light:#F5EDD6;--or-mid:#8A6420;--creme:#FAF8F3;--creme-dark:#F2EDE3;--dark:#181714;--mid:#5A5550;--border:#E4DDD0;--white:#FFF}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--creme);color:var(--dark);font-size:16px;line-height:1.7;overflow-x:hidden}
+h1,h2,h3,.big{font-family:'Cormorant Garamond',serif;font-weight:400;line-height:1.2;text-wrap:balance}
+a{color:var(--or-mid)}
+a:focus-visible,button:focus-visible,input:focus-visible+span{outline:2px solid var(--or);outline-offset:3px}
+.container{max-width:1100px;margin:0 auto;padding:0 4rem}
+.top{background:var(--dark);color:#fff;padding:5rem 0}
+.home{display:inline-block;color:var(--or);text-decoration:none;font-size:15px;margin-bottom:1.25rem}.home:hover{text-decoration:underline}
+.top h1{font-size:clamp(36px,5.5vw,60px);font-weight:300;max-width:17em}
+.top h1 strong{color:var(--or);font-weight:600}
+.top p{max-width:40em;color:rgba(255,255,255,.78);margin:1.5rem 0 2.25rem;font-size:17px}
+.btn{display:inline-block;background:var(--or);color:var(--dark);text-decoration:none;padding:14px 28px;font:500 15px 'DM Sans',sans-serif;border:0;border-radius:3px;cursor:pointer;transition:background .2s}
+.btn:hover{background:#E0BC6A}
+.btn.dark{background:var(--dark);color:#fff}.btn.dark:hover{background:#2A2724}
+section{padding:5rem 0}
+section.w{background:var(--white)}section.c{background:var(--creme-dark)}
+section h2{font-size:clamp(28px,3.5vw,42px);margin-bottom:1.25rem}
+section h2+p{max-width:42em;color:var(--mid);margin-bottom:2.5rem}
+h3{font-size:24px;font-weight:600;margin-bottom:.6rem}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--border);border-radius:8px;overflow:hidden;background:var(--white)}
+.g3>div{padding:2rem 1.75rem;border-right:1px solid var(--border)}.g3>div:last-child{border-right:0}
+.g3 p,.row p,.row li,.two p{color:var(--mid);font-size:15px}
+.g3 ul,.row ul{padding-left:1.1rem;margin-top:.75rem}.g3 li{color:var(--mid);font-size:15px;margin-bottom:.35rem}
+.big{font-size:54px;color:var(--or-mid);line-height:1;margin-bottom:.75rem}
+.row{display:grid;grid-template-columns:16rem 1fr;gap:2.5rem;padding:2rem 0;border-top:1px solid var(--border)}
+.row:last-child{border-bottom:1px solid var(--border)}
+.row p+p{margin-top:.75rem}
+.row b{color:var(--dark);font-weight:500}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+.two p+p{margin-top:1rem}
+.scroll{overflow-x:auto;background:var(--white);border:1px solid var(--border);border-radius:8px}
+table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}
+th,td{text-align:left;padding:1rem 1.25rem;border-bottom:1px solid var(--border);vertical-align:top}
+th{font-weight:500;background:var(--or-light)}tr:last-child td{border-bottom:0}
+details{border-top:1px solid var(--border);padding:1.1rem 0}details:last-child{border-bottom:1px solid var(--border)}
+summary{cursor:pointer;font-weight:500}details p{color:var(--mid);margin-top:.6rem;max-width:44em}
+.end{background:var(--dark);color:#fff;text-align:center}
+.end p{color:rgba(255,255,255,.75);margin:0 auto 2rem!important}
+.src{font-size:14px;color:var(--mid);margin-top:2rem}
+fieldset{border:0;border-top:1px solid var(--border);padding:1.4rem 0;display:grid;grid-template-columns:1fr auto;gap:1rem 2rem;align-items:center}
+legend{float:left;font-weight:500;width:100%}
+.opts{display:flex;flex-wrap:wrap;gap:.5rem}.opts label{position:relative}
+.opts label{cursor:pointer}.opts input{position:absolute;opacity:0}
+.opts span{display:block;padding:.5rem 1rem;border:1px solid var(--border);border-radius:3px;background:var(--creme);font-size:15px;white-space:nowrap}
+.opts input:checked+span{background:var(--dark);color:#fff;border-color:var(--dark)}
+#res{margin-top:2.5rem;padding:2rem;background:var(--or-light);border-radius:8px}#res ul{padding-left:1.1rem;margin:.75rem 0 1.5rem}#res li{margin-bottom:.5rem}
+@media(max-width:900px){.container{padding:0 1.5rem}.g3,.two,.row{grid-template-columns:1fr}.g3>div{border-right:0;border-bottom:1px solid var(--border)}.g3>div:last-child{border-bottom:0}.two{gap:2rem}.row{gap:.75rem}section,.top{padding:3.5rem 0}fieldset{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="top"><div class="container"><a class="home" target="_blank" rel="noopener" href="https://www.axe-rh-strategy.com">Axe RH Strategy</a><h1>Comprendre une fiche de paie, <strong>ligne par ligne.</strong></h1><p>Savoir lire et comprendre une fiche de paie permet de vérifier son salaire et de repérer une erreur à temps. Voici les lignes qui comptent et ce qu'il faut contrôler.</p><a class="btn" href="#ex">Essayer avec mon salaire</a></div></header>
+<main>
+<style>
+.tpl{display:grid;grid-template-columns:1fr 1.15fr;gap:3rem;padding:3rem 0;border-top:1px solid var(--border);align-items:start}
+.tpl p,.tpl li{color:var(--mid);font-size:15px}.tpl ul{padding-left:1.1rem;margin:.75rem 0 1.5rem}
+.cv{background:#fff;border:1px solid var(--border);box-shadow:0 6px 28px rgba(0,0,0,.07);padding:1.75rem;font-size:13px;line-height:1.5}
+.cv strong.n{display:block;font-size:19px;color:var(--dark)}.cv .t{color:var(--or-mid);font-weight:500;font-size:14px}.cv p,.cv li{font-size:13px;color:#3b3733}.cv h4{font:500 13px 'DM Sans',sans-serif;color:var(--dark);border-bottom:1px solid var(--or);margin:1rem 0 .4rem;padding-bottom:.15rem}.cv ul{margin:.2rem 0 .5rem}
+.txt{white-space:pre-wrap;font:400 15px/1.7 'DM Sans',sans-serif;color:#3b3733;background:#fff;border:1px solid var(--border);border-radius:6px;padding:1.5rem;margin:1rem 0;overflow-wrap:anywhere}
+.act{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}.act .btn{padding:10px 20px}
+.lnk{display:flex;flex-wrap:wrap;gap:.75rem 1.75rem}
+.src{max-width:none}
+@media(max-width:900px){.tpl{grid-template-columns:1fr;gap:1.5rem}.txt{padding:1.1rem}}
+</style><style>.r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.tt td{font-weight:500;background:var(--creme)}.f{display:flex;flex-wrap:wrap;gap:1.5rem;margin-bottom:1rem}.f label{font-size:15px;color:var(--mid)}.f input{display:block;margin-top:.35rem;padding:.7rem 1rem;font:500 17px 'DM Sans',sans-serif;border:1px solid #A89F90;border-radius:3px;width:13rem;background:#fff}#msg{color:#9B2C1F;min-height:1.7rem}@media(max-width:700px){#ex table{min-width:0}#ex th:nth-child(2),#ex td:nth-child(2){display:none}#ex th,#ex td{padding:.8rem .75rem}}</style>
+<section class="w"><div class="container"><h2>Les cinq montants à connaître</h2>
+<div class="row"><h3>Salaire brut</h3><p>Le salaire prévu au contrat, plus les heures supplémentaires et les primes, moins les absences non payées. C'est la base des cotisations.</p></div>
+<div class="row"><h3>Montant net social</h3><p>Le montant à utiliser pour les demandes de RSA et de prime d'activité. Il doit figurer sur le bulletin depuis le 1er juillet 2023. Il peut être différent de la somme reçue.</p></div>
+<div class="row"><h3>Net à payer avant impôt</h3><p>Ce qui reste après les cotisations et les autres retenues, comme les titres-restaurant.</p></div>
+<div class="row"><h3>Net imposable</h3><p>Le montant qui sert à calculer l'impôt. Il est souvent plus élevé que le net avant impôt, car une partie de la CSG et la CRDS restent imposables.</p></div>
+<div class="row"><h3>Net payé</h3><p>La somme versée sur votre compte, une fois l'impôt prélevé à la source.</p></div></div></section>
+<section id="ex"><div class="container"><h2>Du brut au net, avec votre salaire</h2><p>Changez le montant brut et le taux d'impôt : les lignes se recalculent. Rien n'est envoyé ni enregistré.</p>
+<div class="f"><label>Salaire brut du mois (€)<input id="brut" type="number" inputmode="decimal" min="100" max="4005" step="10" value="2200"></label><label>Taux d'impôt sur votre bulletin (%)<input id="pas" type="number" inputmode="decimal" min="0" max="43" step="0.1" value="2"></label></div><p id="msg" role="alert"></p>
+<div class="scroll"><table><thead><tr><th>Ligne</th><th>À quoi elle sert</th><th class="r">Montant</th></tr></thead><tbody><tr class=tt><td>Salaire brut</td><td>Base de calcul</td><td class="r" id="l0"></td></tr><tr><td>Retraite de base, plafonnée (6,90 %)</td><td>Votre retraite de la Sécurité sociale</td><td class="r" id="l1"></td></tr><tr><td>Retraite de base, déplafonnée (0,40 %)</td><td>Votre retraite de la Sécurité sociale</td><td class="r" id="l2"></td></tr><tr><td>Retraite complémentaire Agirc-Arrco (3,15 %)</td><td>Vos points de retraite complémentaire</td><td class="r" id="l3"></td></tr><tr><td>Contribution d'équilibre général (0,86 %)</td><td>L'équilibre du régime complémentaire</td><td class="r" id="l4"></td></tr><tr><td>CSG déductible (6,80 % sur 98,25 % du brut)</td><td>La protection sociale</td><td class="r" id="l5"></td></tr><tr><td>CSG non déductible et CRDS (2,90 % sur 98,25 % du brut)</td><td>La protection sociale et la dette sociale</td><td class="r" id="l6"></td></tr><tr class=tt><td>Total des cotisations</td><td></td><td class="r" id="l7"></td></tr><tr class=tt><td>Net avant impôt</td><td>Brut moins cotisations</td><td class="r" id="l8"></td></tr><tr><td>Net imposable</td><td>Net avant impôt plus CSG non déductible et CRDS</td><td class="r" id="l9"></td></tr><tr><td>Impôt prélevé à la source</td><td>Net imposable multiplié par votre taux</td><td class="r" id="l10"></td></tr><tr class=tt><td>Net payé</td><td>Ce que vous recevez</td><td class="r" id="l11"></td></tr></tbody></table></div><p class="src">Estimation avec les taux 2026 du secteur privé, pour un salaire inférieur ou égal au plafond mensuel de la Sécurité sociale (4 005 €). Elle ne compte ni mutuelle, ni prévoyance, ni titres-restaurant, ni transport, ni heures supplémentaires. Les apprentis, les stagiaires, les agents publics et les salariés d'Alsace-Moselle ont des règles particulières.</p></div></section>
+<section class="w"><div class="container"><h2>À vérifier chaque mois</h2>
+<div class="row"><h3>Votre identité et votre poste</h3><ul><li>Nom, emploi réellement occupé et classification</li><li>Convention collective appliquée</li><li>Date d'entrée ou d'ancienneté, si elle est indiquée</li></ul></div>
+<div class="row"><h3>Votre temps de travail</h3><ul><li>Nombre d'heures payées (151,67 heures par mois pour 35 heures par semaine)</li><li>Heures supplémentaires, sur une ligne distincte avec leur majoration</li><li>Absences et arrêts maladie, avec les bonnes dates</li></ul></div>
+<div class="row"><h3>Vos primes et remboursements</h3><ul><li>Primes prévues par le contrat ou la convention collective</li><li>Participation de l'employeur aux abonnements de transport</li><li>Part salariale de la mutuelle et des titres-restaurant</li></ul></div>
+<div class="row"><h3>Vos congés</h3><ul><li>Congés acquis, pris et restants, s'ils figurent sur le bulletin</li><li>Dates des congés pris pendant le mois</li></ul></div>
+<div class="row"><h3>Votre impôt</h3><ul><li>Taux de prélèvement identique à celui de votre espace sur impots.gouv.fr</li><li>Sans taux personnel transmis, l'employeur applique un taux qui dépend seulement du salaire</li></ul></div></div></section>
+<section><div class="container"><h2>Vous avez repéré une erreur</h2><div class="g3"><div><h3>1. Écrivez</h3><p>Signalez l'erreur au service RH ou paie par e-mail, avec la ligne concernée et vos justificatifs.</p></div><div><h3>2. Relancez</h3><p>Sans réponse, envoyez une lettre recommandée. L'inspection du travail et les représentants du personnel peuvent vous renseigner.</p></div><div><h3>3. Faites valoir vos droits</h3><p>En dernier recours, le conseil de prud'hommes. Le délai pour réclamer un salaire est de 3 ans : n'attendez pas.</p></div></div>
+<h3 style="margin-top:2.5rem">Modèle de message</h3><pre class="txt" id="t-paie">Objet : Bulletin de paie de [mois et année], demande de vérification
+
+Bonjour,
+
+En relisant mon bulletin de paie de [mois], j'ai relevé un écart sur la ligne [nom de la ligne].
+
+Le bulletin indique [montant ou nombre d'heures]. D'après [contrat, planning, justificatif], j'attendais [montant ou nombre d'heures].
+
+Pouvez-vous vérifier ce point et, si nécessaire, établir une régularisation ? Vous trouverez les justificatifs en pièce jointe.
+
+Je vous remercie de votre retour.
+
+Cordialement,
+Prénom NOM</pre><div class="act"><button class="btn" type="button" data-copy="t-paie">Copier le texte</button></div></div></section>
+<section class="w"><div class="container"><h2>Questions fréquentes</h2>
+<details><summary>Combien de temps garder ses fiches de paie ?</summary><p>Toute la vie, au moins jusqu'au calcul de la retraite. Conservez aussi une copie numérique.</p></details>
+<details><summary>Pourquoi mon net change-t-il d'un mois à l'autre ?</summary><p>Les causes habituelles sont une absence, des heures supplémentaires, une prime, un nouveau taux d'impôt ou un changement de cotisation de mutuelle.</p></details>
+<details><summary>Que signifie « coût total employeur » ?</summary><p>C'est le salaire brut plus les cotisations payées par l'employeur. Vous ne recevez pas cette somme, mais elle finance vos droits sociaux.</p></details>
+<details><summary>Une grève peut-elle apparaître sur le bulletin ?</summary><p>Non. L'exercice du droit de grève et l'activité de représentant du personnel ne doivent pas y être mentionnés. Une absence non payée peut y figurer, sans en donner le motif.</p></details>
+<details><summary>La présentation du bulletin va-t-elle changer en 2027 ?</summary><p>Un modèle simplifié doit devenir obligatoire le 1er janvier 2027, après plusieurs reports. Les montants et les droits restent les mêmes, seule la présentation change.</p></details>
+<p class="src">Page à jour au 24 décembre 2026. Pour aller plus loin : <a target="_blank" rel="noopener" href="https://www.service-public.gouv.fr/particuliers/vosdroits/F559">Service-Public, fiche de paie</a> ; <a target="_blank" rel="noopener" href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2302">Service-Public, cotisations salariales</a>.</p></div></section><section class="c"><div class="container"><h2>Aller plus loin</h2><div class="lnk"><a target="_blank" rel="noopener" href="https://axe-rh.github.io/axe-rh-coach/modeles-cv.html">Modèles de CV</a><a target="_blank" rel="noopener" href="https://axe-rh.github.io/axe-rh-coach/modeles-lettres.html">Modèles de lettres</a><a target="_blank" rel="noopener" href="https://axe-rh.github.io/axe-rh-coach/modeles-emails.html">Modèles d'e-mails</a><a target="_blank" rel="noopener" href="https://axe-rh.github.io/axe-rh-coach/aides-emploi.html">Aides et sites utiles</a><a target="_blank" rel="noopener" href="https://www.axe-rh-strategy.com/coach-entretien">S'entraîner avec le coach entretien</a></div></div></section><script>
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{
+  const t=document.getElementById(b.dataset.copy).textContent,a=document.createElement('textarea');
+  a.value=t;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();
+  let ok=false;try{ok=document.execCommand('copy');}catch(e){}a.remove();
+  if(!ok){try{await navigator.clipboard.writeText(t);ok=true;}catch(e){}}
+  const o=b.dataset.label||(b.dataset.label=b.textContent);
+  b.textContent=ok?'Copié':'Sélectionnez le texte à la main';setTimeout(()=>b.textContent=o,2500);
+}));
+</script><script>
+(function(){
+const b=document.getElementById('brut'),p=document.getElementById('pas'),m=document.getElementById('msg');
+const f=n=>n.toLocaleString('fr-FR',{minimumFractionDigits:2,maximumFractionDigits:2})+' €',r=n=>Math.round((n+1e-9)*100)/100;
+const s=(i,v)=>document.getElementById(i).textContent=f(v);
+function go(){
+  const g=parseFloat(b.value),t=parseFloat(p.value);
+  if(!(g>=100&&g<=4005&&t>=0&&t<=43)){m.textContent='Indiquez un brut entre 100 et 4 005 € et un taux entre 0 et 43 %.';return;}
+  m.textContent='';
+  const v1=r(g*.069),v2=r(g*.004),a=r(g*.0315),c=r(g*.0086),d=r(g*.9825*.068),n=r(g*.9825*.029);
+  const tot=r(v1+v2+a+c+d+n),net=r(g-tot),imp=r(net+n),pas=r(imp*t/100);
+  s('l0',g);s('l1',v1);s('l2',v2);s('l3',a);s('l4',c);s('l5',d);s('l6',n);s('l7',tot);s('l8',net);s('l9',imp);s('l10',pas);s('l11',r(net-pas));
+}
+b.addEventListener('input',go);p.addEventListener('input',go);go();
+})();
+</script><section class="end"><div class="container"><h2>Une ligne vous échappe ?</h2><p>Parlons-en : je vous aide à la comprendre.</p><a class="btn " target="_blank" rel="noopener" href="https://calendly.com/axerhstrategy/30min">Prendre rendez-vous</a></div></section>
+</main>
+</body>
+</html>
