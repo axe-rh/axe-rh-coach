@@ -327,6 +327,12 @@ body {
   font-weight: 300;
 }
 
+.ent-head { display: flex; justify-content: space-between; align-items: center; gap: 16px 24px; }
+.ent-links { display: grid; gap: 4px; }
+.ent-links a { font-size: 14px; color: var(--or); text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+.ent-links a:hover { color: var(--white); }
+@media (max-width: 600px) { .ent-head { flex-direction: column; align-items: flex-start; } .ent-links { gap: 10px; } }
+
 /* COACH CTA */
 .coach-section {
   padding: 6rem 0;
@@ -543,7 +549,15 @@ footer {
     <div class="entreprises-band">
       <div class="ent-left">
         <div class="eyebrow">Pour les entreprises</div>
-        <h3>Structuration RH,<br>recrutement &<br>conformité sociale</h3>
+        <div class="ent-head">
+          <h3>Structuration RH,<br>recrutement &<br>conformité sociale</h3>
+          <div class="ent-links">
+            <a target="_blank" rel="noopener" href="https://axe-rh.github.io/axe-rh-coach/entreprises.html">Offre entreprises</a>
+            <a target="_blank" rel="noopener" href="https://axe-rh.github.io/axe-rh-coach/realisations.html">Réalisations</a>
+            <a target="_blank" rel="noopener" href="https://axe-rh.github.io/axe-rh-coach/diagnostic-rh.html">Diagnostic gratuit</a>
+            <a target="_blank" rel="noopener" href="https://axe-rh.github.io/axe-rh-coach/obligations-rh-2027.html">Obligations 2027</a>
+          </div>
+        </div>
       </div>
       <div class="ent-divider"></div>
       <div class="ent-right">
