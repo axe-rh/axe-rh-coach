@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comment je peux vous aider | Axe RH Strategy</title>
+<meta name="description" content="Une aide bénévole pour les jeunes, les étudiants, les personnes en reconversion et les jeunes entrepreneurs : CV, entretien, mobilité, projet.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--or:#C9A84C;--or-light:#F5EDD6;--or-mid:#8A6420;--creme:#FAF8F3;--creme-dark:#F2EDE3;--dark:#181714;--mid:#5A5550;--border:#E4DDD0;--white:#FFF}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--creme);color:var(--dark);font-size:16px;line-height:1.7;overflow-x:hidden}
+h1,h2,h3,.big{font-family:'Cormorant Garamond',serif;font-weight:400;line-height:1.2;text-wrap:balance}
+a{color:var(--or-mid)}
+a:focus-visible,button:focus-visible,input:focus-visible+span{outline:2px solid var(--or);outline-offset:3px}
+.container{max-width:1100px;margin:0 auto;padding:0 4rem}
+.top{background:var(--dark);color:#fff;padding:5rem 0}
+.note{background:var(--dark);color:rgba(255,255,255,.7);text-align:center;font-size:14px;padding:1.25rem 1.5rem;border-top:1px solid rgba(255,255,255,.12)}
+.home{display:inline-block;color:var(--or);text-decoration:none;font-size:15px;margin-bottom:1.25rem}.home:hover{text-decoration:underline}
+.top h1{font-size:clamp(36px,5.5vw,60px);font-weight:300;max-width:17em}
+.top h1 strong{color:var(--or);font-weight:600}
+.top p{max-width:40em;color:rgba(255,255,255,.78);margin:1.5rem 0 2.25rem;font-size:17px}
+.btn{display:inline-block;background:var(--or);color:var(--dark);text-decoration:none;padding:14px 28px;font:500 15px 'DM Sans',sans-serif;border:0;border-radius:3px;cursor:pointer;transition:background .2s}
+.btn:hover{background:#E0BC6A}
+.btn.dark{background:var(--dark);color:#fff}.btn.dark:hover{background:#2A2724}
+section{padding:5rem 0}
+section.w{background:var(--white)}section.c{background:var(--creme-dark)}
+section h2{font-size:clamp(28px,3.5vw,42px);margin-bottom:1.25rem}
+section h2+p{max-width:42em;color:var(--mid);margin-bottom:2.5rem}
+h3{font-size:24px;font-weight:600;margin-bottom:.6rem}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--border);border-radius:8px;overflow:hidden;background:var(--white)}
+.g3>div{padding:2rem 1.75rem;border-right:1px solid var(--border)}.g3>div:last-child{border-right:0}
+.g3 p,.row p,.row li,.two p{color:var(--mid);font-size:15px}
+.g3 ul,.row ul{padding-left:1.1rem;margin-top:.75rem}.g3 li{color:var(--mid);font-size:15px;margin-bottom:.35rem}
+.big{font-size:54px;color:var(--or-mid);line-height:1;margin-bottom:.75rem}
+.row{display:grid;grid-template-columns:16rem 1fr;gap:2.5rem;padding:2rem 0;border-top:1px solid var(--border)}
+.row:last-child{border-bottom:1px solid var(--border)}
+.row p+p{margin-top:.75rem}
+.row b{color:var(--dark);font-weight:500}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+.two p+p{margin-top:1rem}
+.scroll{overflow-x:auto;background:var(--white);border:1px solid var(--border);border-radius:8px}
+table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}
+th,td{text-align:left;padding:1rem 1.25rem;border-bottom:1px solid var(--border);vertical-align:top}
+th{font-weight:500;background:var(--or-light)}tr:last-child td{border-bottom:0}
+details{border-top:1px solid var(--border);padding:1.1rem 0}details:last-child{border-bottom:1px solid var(--border)}
+summary{cursor:pointer;font-weight:500}details p{color:var(--mid);margin-top:.6rem;max-width:44em}
+.end{background:var(--dark);color:#fff;text-align:center}
+.end p{color:rgba(255,255,255,.75);margin:0 auto 2rem!important}
+.src{font-size:14px;color:var(--mid);margin-top:2rem}
+fieldset{border:0;border-top:1px solid var(--border);padding:1.4rem 0;display:grid;grid-template-columns:1fr auto;gap:1rem 2rem;align-items:center}
+legend{float:left;font-weight:500;width:100%}
+.opts{display:flex;flex-wrap:wrap;gap:.5rem}.opts label{position:relative}
+.opts label{cursor:pointer}.opts input{position:absolute;opacity:0}
+.opts span{display:block;padding:.5rem 1rem;border:1px solid var(--border);border-radius:3px;background:var(--creme);font-size:15px;white-space:nowrap}
+.opts input:checked+span{background:var(--dark);color:#fff;border-color:var(--dark)}
+#res{margin-top:2.5rem;padding:2rem;background:var(--or-light);border-radius:8px}#res ul{padding-left:1.1rem;margin:.75rem 0 1.5rem}#res li{margin-bottom:.5rem}
+@media(max-width:900px){.container{padding:0 1.5rem}.g3,.two,.row{grid-template-columns:1fr}.g3>div{border-right:0;border-bottom:1px solid var(--border)}.g3>div:last-child{border-bottom:0}.two{gap:2rem}.row{gap:.75rem}section,.top{padding:3.5rem 0}fieldset{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="top"><div class="container"><a class="home" target="_blank" rel="noopener" href="https://www.axe-rh-strategy.com">Axe RH Strategy</a><h1>Comment je peux <strong>vous aider.</strong></h1><p>Une aide bénévole pour préparer votre avenir professionnel, avec le regard d'une professionnelle des ressources humaines.</p><a class="btn" href="#a">Voir les aides</a></div></header>
+<main>
+<style>
+.tpl{display:grid;grid-template-columns:1fr 1.15fr;gap:3rem;padding:3rem 0;border-top:1px solid var(--border);align-items:start}
+.tpl p,.tpl li{color:var(--mid);font-size:15px}.tpl ul{padding-left:1.1rem;margin:.75rem 0 1.5rem}
+.cv{background:#fff;border:1px solid var(--border);box-shadow:0 6px 28px rgba(0,0,0,.07);padding:1.75rem;font-size:13px;line-height:1.5}
+.cv strong.n{display:block;font-size:19px;color:var(--dark)}.cv .t{color:var(--or-mid);font-weight:500;font-size:14px}.cv p,.cv li{font-size:13px;color:#3b3733}.cv h4{font:500 13px 'DM Sans',sans-serif;color:var(--dark);border-bottom:1px solid var(--or);margin:1rem 0 .4rem;padding-bottom:.15rem}.cv ul{margin:.2rem 0 .5rem}
+.txt{white-space:pre-wrap;font:400 15px/1.7 'DM Sans',sans-serif;color:#3b3733;background:#fff;border:1px solid var(--border);border-radius:6px;padding:1.5rem;margin:1rem 0;overflow-wrap:anywhere}
+.act{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}.act .btn{padding:10px 20px}
+.lnk{display:flex;flex-wrap:wrap;gap:.75rem 1.75rem}
+.src{max-width:none}
+@media(max-width:900px){.tpl{grid-template-columns:1fr;gap:1.5rem}.txt{padding:1.1rem}}
+</style><section class="w" id="a"><div class="container"><h2>Selon votre situation</h2>
+<div class="row"><h3>Préparer sa candidature</h3><div><p>Relire votre CV et votre profil LinkedIn, clarifier ce que vous cherchez.</p><p><a target="_blank" rel="noopener" href="https://axe-rh.github.io/axe-rh-coach/modeles-cv.html">Modèles de CV</a>, <a target="_blank" rel="noopener" href="https://axe-rh.github.io/axe-rh-coach/modeles-lettres.html">modèles de lettres</a>, <a target="_blank" rel="noopener" href="https://axe-rh.github.io/axe-rh-coach/modeles-emails.html">modèles d'e-mails</a></p></div></div>
+<div class="row"><h3>Réussir son entretien</h3><div><p>S'entraîner aux questions, structurer sa présentation, comprendre ce que cherche le recruteur.</p><p><a target="_blank" rel="noopener" href="https://www.axe-rh-strategy.com/coach-entretien">Coach entretien</a></p></div></div>
+<div class="row"><h3>Changer de voie</h3><div><p>Repérer vos compétences transférables et construire un plan d'action réaliste.</p><p><a target="_blank" rel="noopener" href="https://axe-rh.github.io/axe-rh-coach/aides-emploi.html">Aides et sites utiles</a></p></div></div>
+<div class="row"><h3>Étudier ou travailler en France</h3><div><p>Comprendre les démarches, préparer l'entretien Campus France, découvrir les codes du recrutement français.</p><p><a target="_blank" rel="noopener" href="https://www.axe-rh-strategy.com/mobilit%C3%A9">Guides mobilité</a></p></div></div>
+<div class="row"><h3>Comprendre son salaire</h3><div><p>Lire son bulletin de paie et vérifier qu'il est juste.</p><p><a target="_blank" rel="noopener" href="https://axe-rh.github.io/axe-rh-coach/fiche-de-paie.html">Comprendre une fiche de paie</a></p></div></div>
+<div class="row"><h3>Lancer son projet</h3><div><p>Pour les jeunes entrepreneurs : première embauche et règles à connaître.</p><p><a target="_blank" rel="noopener" href="https://axe-rh.github.io/axe-rh-coach/entreprises.html">Guide des jeunes entrepreneurs</a></p></div></div></div></section>
+<section class="c"><div class="container"><h2>Un projet personnel et solidaire</h2><p>Axe RH Strategy est un projet personnel, bénévole et non lucratif. Il aide les jeunes, les étudiants, les personnes en reconversion et les jeunes entrepreneurs à préparer leur avenir professionnel. Les contenus, les modèles et les échanges sont gratuits. Aucune prestation n'est vendue sur ce site. Seul mon livre est vendu, par Amazon.</p><p style="color:var(--mid);max-width:42em">Je ne délivre ni visa, ni contrat, ni promesse d'embauche. Mon rôle est de vous aider à réussir vos démarches par vous-même.</p></div></section><section class="end"><div class="container"><h2>Parlons de votre situation</h2><p>Un échange bénévole pour voir comment vous aider.</p><a class="btn " target="_blank" rel="noopener" href="https://calendly.com/axerhstrategy/30min">Prendre rendez-vous</a></div></section>
+</main>
+<p class="note">Axe RH Strategy est un projet personnel, bénévole et non lucratif.</p>
+</body>
+</html>
